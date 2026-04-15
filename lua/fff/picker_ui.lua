@@ -2314,9 +2314,12 @@ function M.select(action)
 
   local config = require('fff.conf').get()
   local base_path = config.base_path
+
+  print('path: ' .. path)
   print('base_path: ' .. base_path)
 
   local relative_path = vim.fn.fnamemodify(path, ':.')
+  print('relative_path: ' .. relative_path)
   local location = M.state.location -- Capture location before closing
   local query = M.state.query -- Capture query before closing for tracking
   local mode = M.state.mode -- Capture mode before closing for tracking
